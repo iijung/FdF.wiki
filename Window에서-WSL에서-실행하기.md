@@ -16,8 +16,9 @@ WSL에서 리눅스 GUI 프로그램을 사용하기 위해서는 아래의 단�
   - [x] Disable access control
   - Additional parameters for VcXsrv
     ```
-    -ac
+    -ac  # 액세스 제어 제한 비활성화
     ```
+    - 추가 옵션은 [공식 홈페이지 Wiki](https://sourceforge.net/p/vcxsrv/wiki/Using%20VcXsrv%20Windows%20X%20Server/) 참고 
 - Finish configuration
   - `Save configuration` 후 해당 파일 클릭 시 위 옵션이 적용되어 XLaunch가 실행됨
 
